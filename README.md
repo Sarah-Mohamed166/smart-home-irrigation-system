@@ -107,8 +107,7 @@ Artificial Intelligence Engineer
 
 ## 📄 Report
 
-📥 [Download Full Report](./Smart_Home_Report.pdf)
-
+📥 [Download Full Report](./Smart_Home_Report.pdf?raw=1)
 ---
 
 ## 📜 License
