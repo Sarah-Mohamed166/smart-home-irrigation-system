@@ -7,7 +7,23 @@
 <p align="center">
 An embedded smart home project that automates garden irrigation using soil moisture sensing, rain detection, and relay-controlled water pumping.
 </p>
+<p align="center">
+  <img src="images/logo.png" width="250"/>
+</p>
 
+<h1 align="center">🌱 Smart Home Irrigation System</h1>
+
+<p align="center">
+  <b>Embedded system for automated irrigation using sensors and Arduino</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Arduino-UNO-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ATmega32-Microcontroller-green?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Project-Active-brightgreen?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Domain-Embedded%20Systems-orange?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge"/>
+</p>
 ---
 
 ## 📌 Project Overview
@@ -104,12 +120,6 @@ This project demonstrates how smart home technology can automate everyday tasks 
 Artificial Intelligence Engineer  
 
 ---
-
-## 📄 Report
-
-## 📄 Report
-
-📥 [Download Full Report](https://raw.githubusercontent.com/Sarah-Mohamed166/smart-home-irrigation-system/main/smart_home_report.pdf)
 
 ## 📜 License
 
