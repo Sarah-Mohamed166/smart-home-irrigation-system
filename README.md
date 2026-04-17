@@ -16,7 +16,6 @@
   <img src="https://img.shields.io/badge/Domain-Embedded%20Systems-orange?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge"/>
 </p>
----
 
 ## 📌 Project Overview
 
