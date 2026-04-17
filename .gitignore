@@ -1,0 +1,11 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Arduino
+*.o
+*.hex
+*.elf
+
+# Temp
+*.tmp
