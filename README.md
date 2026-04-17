@@ -1,12 +1,4 @@
-<p align="center">
-  <img src="images/logo.png" alt="Smart Home Irrigation System Logo" width="300"/>
-</p>
 
-<h1 align="center">🌱 Smart Home Irrigation System</h1>
-
-<p align="center">
-An embedded smart home project that automates garden irrigation using soil moisture sensing, rain detection, and relay-controlled water pumping.
-</p>
 <p align="center">
   <img src="images/logo.png" width="250"/>
 </p>
