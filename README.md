@@ -107,8 +107,7 @@ Artificial Intelligence Engineer
 
 ## 📄 Report
 
-📥 [Download Full Report](./Smart_Home_Report.pdf?raw=1)
----
+📥 [Download Full Report](https://raw.githubusercontent.com/Sarah-Mohamed166/smart-home-irrigation-system/main/smart_home_report.pdf)---
 
 ## 📜 License
 
